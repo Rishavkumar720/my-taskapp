@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Task Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+  <style>
+    .active-project {
+      background-color: #d1ecf1 !important;
+      border-left: 5px solid #0dcaf0;
+    }
+  </style>
+</head>
+<body class="bg-light container py-4">
+
+  <h1 class="mb-4">Task Management</h1>
+
+  <!-- Projects Section -->
+  <h2>Projects</h2>
+  <div id="projects" class="mb-3"></div>
+
+  <h4>Create Project</h4>
+  <input id="projectTitle" class="form-control mb-2" placeholder="Project Title">
+  <textarea id="projectDesc" class="form-control mb-2" placeholder="Project Description"></textarea>
+  <button onclick="createProject()" class="btn btn-primary mb-4">Add Project</button>
+
+  <hr>
+
+  <!-- Tasks Section -->
+  <h2>Tasks</h2>
+  <div id="tasks" class="mb-3"></div>
+
+  <h4>Create Task</h4>
+  <input id="taskTitle" class="form-control mb-2" placeholder="Task Title">
+  <textarea id="taskDesc" class="form-control mb-2" placeholder="Task Description"></textarea>
+  <button onclick="createTask()" class="btn btn-success">Add Task</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
